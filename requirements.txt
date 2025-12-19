@@ -1,0 +1,23 @@
+# GUI Framework
+PySide6>=6.6.0
+
+# Database and ORM
+SQLAlchemy>=2.0.0
+
+# Data manipulation and export
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Date handling
+python-dateutil>=2.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-qt>=4.2.0
+pytest-cov>=4.1.0
+hypothesis>=6.92.0
+
+# Packaging
+pyinstaller>=6.0.0
